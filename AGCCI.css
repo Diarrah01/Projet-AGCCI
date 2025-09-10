@@ -1,0 +1,34 @@
+.h-1{
+    color: rgb(235, 110, 183);
+    font-style: italic;
+    
+    
+}
+.camph1{
+    
+    border:  5px solid pink;
+    border-radius: 20px;
+
+}
+.camph2{
+    
+    border:  5px solid pink;
+    border-radius: 20px;
+   
+    
+    
+}
+.Divph{
+color: aqua;
+}
+.h2{
+    color: rgb(228, 24, 197);
+    border:5px solid black ;
+text-align: center;
+height: 30px;
+}
+span{
+    color: black;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
